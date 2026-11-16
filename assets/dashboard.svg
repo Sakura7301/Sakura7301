@@ -22,12 +22,12 @@
 <g>
   <circle cx="26" cy="26" r="3.4" fill="#C2492F" opacity="0.85"/><circle cx="40" cy="26" r="3.4" fill="#DEE2E6" opacity="0.65"/><circle cx="54" cy="26" r="3.4" fill="#495157"/>
   <text x="70" y="30" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.4" fill="#88857C">github · stats snapshot</text>
-  <text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">SYNC 2026-11-09</text>
+  <text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">SYNC 2026-11-16</text>
   <line x1="24" y1="48" x2="856" y2="48" stroke="rgba(255,255,255,0.10)"/>
 </g>
 <g>
   <rect x="24" y="62" width="198" height="80" rx="12" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
-  <text x="42" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">76</text>
+  <text x="42" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">79</text>
   <text x="42" y="124" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.1" fill="#ABA89E">PUBLIC REPOS · 公开仓库</text>
 </g>
 <g>
