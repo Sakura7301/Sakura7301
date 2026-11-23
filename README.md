@@ -37,7 +37,7 @@
 
 <img src="assets/projects.svg" width="880" alt="精选作品：MeiHuaYi、Notes、sakuraTools、OnlieProgrammingServer、Weaver、sakura-mqtt" />
 
-<p align="right"><sub>全部 79 个仓库 → <a href="https://github.com/Sakura7301?tab=repositories">Repositories</a></sub></p>
+<p align="right"><sub>全部 81 个仓库 → <a href="https://github.com/Sakura7301?tab=repositories">Repositories</a></sub></p>
 
 <sub>04 · STATS</sub>
 
