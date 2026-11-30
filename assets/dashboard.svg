@@ -22,17 +22,17 @@
 <g>
   <circle cx="26" cy="26" r="3.4" fill="#C2492F" opacity="0.85"/><circle cx="40" cy="26" r="3.4" fill="#DEE2E6" opacity="0.65"/><circle cx="54" cy="26" r="3.4" fill="#495157"/>
   <text x="70" y="30" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.4" fill="#88857C">github · stats snapshot</text>
-  <text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">SYNC 2026-11-23</text>
+  <text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">SYNC 2026-11-30</text>
   <line x1="24" y1="48" x2="856" y2="48" stroke="rgba(255,255,255,0.10)"/>
 </g>
 <g>
   <rect x="24" y="62" width="198" height="80" rx="12" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
-  <text x="42" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">81</text>
+  <text x="42" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">92</text>
   <text x="42" y="124" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.1" fill="#ABA89E">PUBLIC REPOS · 公开仓库</text>
 </g>
 <g>
   <rect x="234" y="62" width="198" height="80" rx="12" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
-  <text x="252" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">14</text>
+  <text x="252" y="102" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="27" font-weight="800" fill="url(#numGrad)">18</text>
   <text x="252" y="124" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" letter-spacing="1.1" fill="#ABA89E">ORIGINAL REPOS · 原创仓库</text>
 </g>
 <g>
@@ -50,32 +50,32 @@
   <g>
   <text x="456" y="104" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">C</text>
   <rect x="536" y="96" width="250" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
-  <rect x="536" y="96" width="120.7" height="8" rx="4" fill="#EDE9DE" opacity="0.9"/>
-  <text x="856" y="104" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">48.3%</text>
+  <rect x="536" y="96" width="112.4" height="8" rx="4" fill="#EDE9DE" opacity="0.9"/>
+  <text x="856" y="104" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">45.0%</text>
 </g>
 <g>
   <text x="456" y="135" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">Python</text>
   <rect x="536" y="127" width="250" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
-  <rect x="536" y="127" width="80.3" height="8" rx="4" fill="#C3C9CE" opacity="0.9"/>
-  <text x="856" y="135" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">32.1%</text>
+  <rect x="536" y="127" width="74.8" height="8" rx="4" fill="#C3C9CE" opacity="0.9"/>
+  <text x="856" y="135" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">29.9%</text>
 </g>
 <g>
   <text x="456" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">JavaScript</text>
   <rect x="536" y="158" width="250" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
-  <rect x="536" y="158" width="23.7" height="8" rx="4" fill="#959DA4" opacity="0.9"/>
-  <text x="856" y="166" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">9.5%</text>
+  <rect x="536" y="158" width="33.7" height="8" rx="4" fill="#959DA4" opacity="0.9"/>
+  <text x="856" y="166" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">13.5%</text>
 </g>
 <g>
   <text x="456" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">C++</text>
   <rect x="536" y="189" width="250" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
   <rect x="536" y="189" width="18.0" height="8" rx="4" fill="#6C747C" opacity="0.9"/>
-  <text x="856" y="197" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">7.1%</text>
+  <text x="856" y="197" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">6.6%</text>
 </g>
 <g>
-  <text x="456" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">HTML</text>
+  <text x="456" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','WenQuanYi Zen Hei',sans-serif" font-size="11" fill="#F3EFE4">TypeScript</text>
   <rect x="536" y="220" width="250" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
   <rect x="536" y="220" width="18.0" height="8" rx="4" fill="#4B535A" opacity="0.9"/>
-  <text x="856" y="228" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">1.5%</text>
+  <text x="856" y="228" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#ABA89E">1.9%</text>
 </g>
 </g>
 <text x="24" y="280" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" fill="#6E6B63">byte-weighted · own repositories only · 由 scripts/render.mjs 生成</text>
