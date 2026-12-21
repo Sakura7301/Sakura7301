@@ -20,7 +20,7 @@
 <rect width="880" height="306" fill="url(#panelLight)"/>
 
 <text x="24" y="30" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="2" fill="#88857C">FEATURED · 精选作品</text>
-<text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">6 / 93 PUBLIC REPOS</text>
+<text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="9" letter-spacing="1.2" fill="#6E6B63">6 / 94 PUBLIC REPOS</text>
 <g>
   <rect x="24" y="48" width="268" height="110" rx="12" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
   <rect x="38" y="49" width="240" height="1.2" rx="0.6" fill="url(#cardTop)" opacity="0.85"/>
